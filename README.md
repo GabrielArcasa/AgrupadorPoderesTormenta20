@@ -12,7 +12,7 @@ Módulo para o sistema **Tormenta20** no Foundry VTT que permite organizar a aba
 ## 🚀 Instalação
 Para instalar, utilize o link do manifesto abaixo no seu Foundry VTT:
 ```
-https://github.com/GabrielArcasa/Agrupador-de-Poderes-Tormenta20/releases/download/v1.0/module.json
+https://github.com/GabrielArcasa/AgrupadorPoderesTormenta20/releases/latest/download/module.json
 ```
 
 ## 🛠️ Compatibilidade
