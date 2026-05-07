@@ -1,0 +1,46 @@
+{
+  "id": "modulo-agrupamento-poderes",
+  "title": "Agrupamento de Poderes",
+  "description": "Módulo que adiciona funcionalidade de agrupamento de poderes para o sistema Tormenta20, permitindo organizar poderes em pastas customizáveis com cores e drag-and-drop.",
+  "authors": [
+    {
+      "name": "Gabriel Arcasa"
+    }
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "tormenta20",
+        "type": "system"
+      }
+    ]
+  },
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "11",
+    "verified": "13"
+  },
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "styles": [
+    "./styles/power-folders.css"
+  ],
+  "languages": [
+    {
+      "lang": "pt-BR",
+      "name": "Português (Brasil)",
+      "path": "lang/pt-BR.json"
+    },
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "system": ["tormenta20"],
+  "bugs": "https://github.com/GabrielArcasa/Agrupador-de-Poderes-Tormenta20/issues",
+  "url": "https://github.com/GabrielArcasa/Agrupador-de-Poderes-Tormenta20/",
+  "manifest": "",
+  "download": ""
+}
